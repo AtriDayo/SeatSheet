@@ -10,3 +10,4 @@ coverage
 *.tsbuildinfo
 frontend/.vite
 backend/generated
+/.agents/
